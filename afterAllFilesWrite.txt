@@ -1,0 +1,2 @@
+/Users/eai/ghq/github.com/eai04191/orval-repl/src/generated/endpoints/pets/pets.zod.ts
+/Users/eai/ghq/github.com/eai04191/orval-repl/src/generated/endpoints/swaggerPetstore.schemas.zod.ts
