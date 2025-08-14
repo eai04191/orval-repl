@@ -1,14 +1,11 @@
 {
     "name": "orval-repl",
-    "version": "1.0.0",
-    "main": "index.js",
+    "version": "0.0.0",
     "scripts": {
-        "format": "prettier --write ."
+        "format": "prettier --write .",
+        "orval": "orval"
     },
-    "keywords": [],
-    "author": "",
     "license": "MIT",
-    "description": "",
     "dependencies": {
         "orval": "^7.11.2"
     },
